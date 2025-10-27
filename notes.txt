@@ -1,0 +1,10 @@
+possible features:
+- needs to have business address and phone displayed on entry page.
+- needs to communicate with google calendar if that's possible.
+- needs to be able to offer several products. maybe each product needs to have a time allotment? ask Hannah how long for hair, makeup etc.
+- needs to have admin and staff users, customers log in as guests.
+- needs to work on the phone as well as on website
+- check if we need to attach it to an online database? probably yes
+- needs to send emails and sms for alerts and receipts
+- needs to make receipts somehow? or maybe send receipts from different app?
+- ask Hannah how she does her invoices: how does she ask the customers for cash and how does she report it to the government?
