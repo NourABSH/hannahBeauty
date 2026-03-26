@@ -11,6 +11,6 @@ import os
 
 from django.core.wsgi import get_wsgi_application
 
-os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'hannah_beauty.settings')
+os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'hannahBeauty.settings')
 
 application = get_wsgi_application()

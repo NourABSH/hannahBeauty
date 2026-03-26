@@ -11,6 +11,6 @@ import os
 
 from django.core.asgi import get_asgi_application
 
-os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'hannah_beauty.settings')
+os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'hannahBeauty.settings')
 
 application = get_asgi_application()
