@@ -1,7 +1,7 @@
 possible features:
 - needs to have business address and phone displayed on entry page.
 - needs to communicate with google calendar if that's possible.
-- needs to be able to offer several products. maybe each product needs to have a time allotment? ask Hannah how long for hair, makeup etc.
+- needs to be able to offer several products. needs to allow Admin to edit products and post new ones.
 - needs to have admin and staff users, customers log in as guests.
 - needs to work on the phone as well as on website
 - check if we need to attach it to an online database? probably yes
