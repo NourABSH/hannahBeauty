@@ -8,3 +8,8 @@ possible features:
 - needs to send emails and sms for alerts and receipts
 - needs to make receipts somehow? or maybe send receipts from different app?
 - ask Hannah how she does her invoices: how does she ask the customers for cash and how does she report it to the government?
+- right now bookings don't overlap globally, we need to change it to per user so that different staff members can have overlapping appointments
+- need to build in minimum booking time - for example prevent bookings under 2 hours from booking time. Ask Hannah.
+- need to make sure bookings are only during business hours. Ask Hannah what's the business hours. Also needs to correspond to days of the week - no work on Sat/Fri for example
+- need to allow Admin to set and edit business hours. Maybe also build a reminder that corresponds to Jewish holidays to edit the hours a week before?
+- service prices need to explicitly state 'nis'

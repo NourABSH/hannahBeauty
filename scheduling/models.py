@@ -1,4 +1,6 @@
+from django.core.exceptions import ValidationError
 from django.db import models
+from django.utils import timezone
 
 
 class Service(models.Model):
@@ -25,3 +27,40 @@ class Booking(models.Model):
 
     def __str__(self):
         return f"{self.customer_name} - {self.service.name} at {self.appointment_datetime}"
+
+    @property
+    def end_datetime(self):
+        return self.appointment_datetime + self.service.duration
+
+    def clean(self):
+        super().clean()
+
+        if not self.service_id or not self.appointment_datetime:
+            return
+
+        if self.appointment_datetime < timezone.now():
+            raise ValidationError({
+                "appointment_datetime": "Appointment cannot be in the past."
+            })
+
+        proposed_start = self.appointment_datetime
+        proposed_end = self.end_datetime
+
+        overlapping_bookings = Booking.objects.filter(
+            appointment_datetime__lt=proposed_end,
+            status__in=["pending", "approved"],
+        ).exclude(pk=self.pk)
+
+        overlapping_bookings = [
+            booking for booking in overlapping_bookings
+            if booking.end_datetime > proposed_start
+        ]
+
+        if any(overlapping_bookings):
+            raise ValidationError(
+                "This booking overlaps with an existing appointment."
+            )
+
+    def save(self, *args, **kwargs):
+        self.full_clean()
+        super().save(*args, **kwargs)
